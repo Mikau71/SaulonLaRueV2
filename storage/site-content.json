@@ -1,0 +1,37 @@
+{
+    "council": {
+        "title": "Prochain conseil municipal",
+        "date": "2026-12-07",
+        "type": "Ordre du jour",
+        "agendaUrl": "https://www.saulonlarue.fr/files/Ordre-du-jour-CM-7-dec-2026.pdf"
+    },
+    "news": [
+        {
+            "id": "74799ac44c25f8ded95a1c6a",
+            "title": "Troisième actu de test",
+            "date": "2026-12-05",
+            "summary": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+            "image": "/uploads/2aa04f1cecc757bf80206ffdf0df9952.jpg"
+        },
+        {
+            "id": "42356c72379f3300fdefb3b3",
+            "title": "Deuxième actu de test",
+            "date": "2026-12-05",
+            "summary": "On est là",
+            "image": ""
+        },
+        {
+            "id": "c1c53bb7bc9a9a3615dfe6d8",
+            "title": "Première actualité de test",
+            "date": "2026-12-05",
+            "summary": "Bonsoir, premier résumé de test !"
+        }
+    ],
+    "photos": [
+        {
+            "id": "9006564047c42f13f0deaea1",
+            "caption": "Saulon la rue from the sky",
+            "file": "/uploads/e5548544ddbeb5950b43b36eb03a90ea.jpg"
+        }
+    ]
+}
