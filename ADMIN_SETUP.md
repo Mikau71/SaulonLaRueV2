@@ -20,3 +20,6 @@ Chaque actualité peut inclure une photo JPEG, PNG ou WebP de 8 Mo maximum. Les 
 Le dossier `storage/` et le dossier `uploads/` doivent être accessibles en écriture par PHP et conservés lors des déploiements. Le contenu éditorial est dans `storage/site-content.json`; les PDF et images sont enregistrés dans `uploads/`. Les téléversements acceptent uniquement les PDF, JPEG, PNG et WebP, avec une limite de taille affichée dans le formulaire.
 
 Utilisez HTTPS en production : le cookie de session devient alors `Secure`, reste `HttpOnly` et utilise `SameSite=Lax`. PHP 7.3 ou ultérieur est requis.
+
+Pour lancer le serveur PHP en local : 
+php -S localhost:8000

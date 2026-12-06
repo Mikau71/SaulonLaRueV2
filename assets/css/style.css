@@ -155,8 +155,12 @@ footer a:hover{color:var(--pinot);text-decoration:underline}
 .page-hero h1{margin:0;font:800 clamp(2.5rem,8vw,5rem)/.95 var(--display);letter-spacing:-.04em}
 .page-lead{max-width:42rem;margin:1.2rem 0 0;color:rgba(255,255,255,.82);font-size:1.1rem}
 .page-content{min-height:35vh}
+.mayor-portrait{display:block;max-width:100%;height:auto;margin:0 auto 1.5rem;border-radius:24px}
+.mayor-name{text-align:center}
+.mayor-separator{margin:2.5rem 0;border:0;border-top:1px solid var(--line)}
 .page-placeholder{max-width:760px;padding:1.4rem 1.6rem;border:1px dashed var(--line);border-radius:24px;background:var(--surface);color:var(--muted)}
 .page-placeholder p{margin:0}
+.map-frame{display:block;width:100%;min-height:320px;aspect-ratio:16/9;border:0;border-radius:24px}
 .news-grid,.photo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:1rem}
 .news-card,.photo-card{margin:0;padding:1.3rem;border:1px solid var(--line);border-radius:22px;background:var(--surface)}
 .news-card{transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
